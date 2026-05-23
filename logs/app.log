@@ -1,0 +1,609 @@
+2026-05-22 18:36:52,646 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:37:09,558 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /
+2026-05-22 18:37:09,578 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 18:37:46,511 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:37:52,549 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:37:55,964 - root - CRITICAL - Error durante la inicializacion de la app : FastAPI.include_router() missing 1 required positional argument: 'router'
+Traceback (most recent call last):
+  File "F:\pruebas\proyecto_universidad\main.py", line 33, in create_app
+    init_app(app)  # Esto registrará todos los blueprints y CORS
+    ~~~~~~~~^^^^^
+  File "F:\pruebas\proyecto_universidad\src\api\__init__.py", line 8, in init_app
+    app.include_router()
+    ~~~~~~~~~~~~~~~~~~^^
+TypeError: FastAPI.include_router() missing 1 required positional argument: 'router'
+2026-05-22 18:37:57,955 - root - CRITICAL - Error durante la inicializacion de la app : name 'he' is not defined
+Traceback (most recent call last):
+  File "F:\pruebas\proyecto_universidad\main.py", line 33, in create_app
+    init_app(app)  # Esto registrará todos los blueprints y CORS
+    ~~~~~~~~^^^^^
+  File "F:\pruebas\proyecto_universidad\src\api\__init__.py", line 8, in init_app
+    app.include_router(he)
+                       ^^
+NameError: name 'he' is not defined. Did you mean: 'hex'?
+2026-05-22 18:38:00,339 - root - CRITICAL - Error durante la inicializacion de la app : FastAPI.include_router() missing 1 required positional argument: 'router'
+Traceback (most recent call last):
+  File "F:\pruebas\proyecto_universidad\main.py", line 33, in create_app
+    init_app(app)  # Esto registrará todos los blueprints y CORS
+    ~~~~~~~~^^^^^
+  File "F:\pruebas\proyecto_universidad\src\api\__init__.py", line 8, in init_app
+    app.include_router()
+    ~~~~~~~~~~~~~~~~~~^^
+TypeError: FastAPI.include_router() missing 1 required positional argument: 'router'
+2026-05-22 18:38:12,480 - root - CRITICAL - Error durante la inicializacion de la app : FastAPI.include_router() missing 1 required positional argument: 'router'
+Traceback (most recent call last):
+  File "F:\pruebas\proyecto_universidad\main.py", line 33, in create_app
+    init_app(app)  # Esto registrará todos los blueprints y CORS
+    ~~~~~~~~^^^^^
+  File "F:\pruebas\proyecto_universidad\src\api\__init__.py", line 9, in init_app
+    app.include_router()
+    ~~~~~~~~~~~~~~~~~~^^
+TypeError: FastAPI.include_router() missing 1 required positional argument: 'router'
+2026-05-22 18:38:15,442 - root - CRITICAL - Error durante la inicializacion de la app : module 'src.api.paginas.templates_route' has no attribute 'routes'
+Traceback (most recent call last):
+  File "F:\pruebas\proyecto_universidad\main.py", line 33, in create_app
+    init_app(app)  # Esto registrará todos los blueprints y CORS
+    ~~~~~~~~^^^^^
+  File "F:\pruebas\proyecto_universidad\src\api\__init__.py", line 9, in init_app
+    app.include_router(templates_route)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\aleja\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\applications.py", line 1526, in include_router
+    self.router.include_router(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        router,
+        ^^^^^^^
+    ...<8 lines>...
+        generate_unique_id_function=generate_unique_id_function,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\aleja\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 1339, in include_router
+    for r in router.routes:
+             ^^^^^^^^^^^^^
+AttributeError: module 'src.api.paginas.templates_route' has no attribute 'routes'. Did you mean: 'route'?
+2026-05-22 18:38:19,331 - root - CRITICAL - Error durante la inicializacion de la app : module 'src.api.paginas.templates_route' has no attribute 'router'
+Traceback (most recent call last):
+  File "F:\pruebas\proyecto_universidad\main.py", line 33, in create_app
+    init_app(app)  # Esto registrará todos los blueprints y CORS
+    ~~~~~~~~^^^^^
+  File "F:\pruebas\proyecto_universidad\src\api\__init__.py", line 9, in init_app
+    app.include_router(templates_route.router)
+                       ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'src.api.paginas.templates_route' has no attribute 'router'. Did you mean: 'route'?
+2026-05-22 18:38:35,267 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:38:35,312 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /
+2026-05-22 18:38:35,325 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 18:38:35,440 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /
+2026-05-22 18:38:35,453 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 18:38:37,456 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /
+2026-05-22 18:38:38,543 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /
+2026-05-22 18:38:49,130 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:38:54,854 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /
+2026-05-22 18:39:25,365 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /api/docs
+2026-05-22 18:39:29,593 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /
+2026-05-22 18:42:55,054 - root - CRITICAL - Error durante la inicializacion de la app : 'FastAPI' object has no attribute 'default_response_class'
+Traceback (most recent call last):
+  File "F:\pruebas\proyecto_universidad\main.py", line 33, in create_app
+    init_app(app)  # Esto registrará todos los blueprints y CORS
+    ~~~~~~~~^^^^^
+  File "F:\pruebas\proyecto_universidad\src\api\__init__.py", line 9, in init_app
+    app.include_router(templates_route.router)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aleja\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\applications.py", line 1526, in include_router
+    self.router.include_router(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        router,
+        ^^^^^^^
+    ...<8 lines>...
+        generate_unique_id_function=generate_unique_id_function,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\aleja\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 1353, in include_router
+    router.default_response_class,
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FastAPI' object has no attribute 'default_response_class'
+2026-05-22 18:43:06,098 - root - CRITICAL - Error durante la inicializacion de la app : 'FastAPI' object has no attribute 'default_response_class'
+Traceback (most recent call last):
+  File "F:\pruebas\proyecto_universidad\main.py", line 33, in create_app
+    init_app(app)  # Esto registrará todos los blueprints y CORS
+    ~~~~~~~~^^^^^
+  File "F:\pruebas\proyecto_universidad\src\api\__init__.py", line 9, in init_app
+    app.include_router(templates_route.router)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aleja\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\applications.py", line 1526, in include_router
+    self.router.include_router(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        router,
+        ^^^^^^^
+    ...<8 lines>...
+        generate_unique_id_function=generate_unique_id_function,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\aleja\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 1353, in include_router
+    router.default_response_class,
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FastAPI' object has no attribute 'default_response_class'
+2026-05-22 18:46:40,638 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:46:44,756 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:47:22,078 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:47:31,438 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:47:44,303 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:47:56,047 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:48:15,376 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:48:45,231 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:48:52,191 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:48:58,563 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:49:03,069 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:49:13,517 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:49:18,586 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:49:29,190 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:49:36,322 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /
+2026-05-22 18:49:36,343 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 18:49:43,365 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/script.js
+2026-05-22 18:51:25,900 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:51:26,925 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/script.js
+2026-05-22 18:51:26,928 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 18:51:41,665 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:51:45,838 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:51:47,274 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:51:53,992 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:51:56,201 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:52:01,932 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:52:05,887 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:52:55,119 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:52:57,440 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/script.js
+2026-05-22 18:52:57,444 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 18:53:00,000 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/script.js
+2026-05-22 18:53:00,672 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/script.js
+2026-05-22 18:53:01,096 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/script.js
+2026-05-22 18:53:09,628 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:53:12,230 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/script.js
+2026-05-22 18:53:12,814 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/script.js
+2026-05-22 18:53:22,625 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:53:25,953 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/script.js
+2026-05-22 18:53:25,956 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 18:54:02,187 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:54:04,706 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /index/
+2026-05-22 18:54:04,721 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 18:54:08,612 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/script.js
+2026-05-22 18:54:08,617 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 18:54:15,193 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 18:54:56,519 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 18:54:56,531 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 18:55:22,058 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 18:55:24,199 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 18:59:22,404 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 18:59:26,830 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 18:59:30,695 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 18:59:46,063 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 18:59:46,091 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 19:02:04,309 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:02:04,319 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 19:02:58,621 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 19:02:58,628 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:03:11,855 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 19:03:11,864 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:03:58,815 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 19:03:58,830 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:04:01,574 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 19:04:31,675 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 19:04:31,685 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:04:39,491 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 19:04:39,503 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:06:15,728 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 19:06:15,743 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:07:09,552 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 19:07:09,569 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:07:15,288 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 19:07:15,301 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:12:26,199 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 19:12:26,234 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:14:49,819 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:15:29,229 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/img/fondo1.jpeg
+2026-05-22 19:15:29,231 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:15:30,566 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/img/fondo1.jpeg
+2026-05-22 19:15:30,569 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:15:43,176 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:16:28,196 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:17:00,906 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:21:38,592 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:24:03,269 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:26:06,046 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:26:49,589 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:27:02,124 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:27:09,695 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:27:14,729 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:28:16,681 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:28:25,100 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 19:28:34,558 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 19:28:34,561 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:30:51,247 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 19:30:51,254 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:32:08,450 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 19:32:08,457 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:34:36,035 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:34:40,248 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:34:46,952 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:34:49,126 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:35:01,746 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:35:09,768 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:35:27,468 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:36:51,538 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:37:30,860 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:37:37,506 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:37:41,137 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:37:43,891 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:37:50,400 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:37:55,802 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:38:04,111 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:38:05,995 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:38:10,510 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:40:10,877 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:40:13,842 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:40:40,642 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:40:55,355 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:40:57,438 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:41:06,109 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:41:13,482 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:41:16,117 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:41:18,404 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:41:25,476 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:41:29,013 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:41:31,200 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:41:34,292 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:41:37,287 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:41:41,499 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:41:47,429 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:41:53,568 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:41:55,312 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:42:01,331 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:42:05,840 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:42:07,920 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:42:13,300 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:42:19,556 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:42:23,073 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:42:25,376 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:42:27,118 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:42:32,715 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:42:36,228 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:42:37,213 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:42:39,612 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:42:51,156 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:42:55,453 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:42:58,626 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:43:01,799 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:43:04,202 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:43:05,959 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:43:09,126 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:43:12,414 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:43:16,255 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:43:18,449 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:43:20,633 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:43:26,112 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:43:27,314 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:43:33,026 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:43:34,782 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:43:41,242 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:44:03,229 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:44:05,680 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:44:12,179 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:44:13,275 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:44:18,109 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:44:32,760 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:44:34,507 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:44:39,453 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:44:41,534 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:44:45,242 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:44:55,021 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:44:56,880 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:45:19,966 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:45:22,928 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:45:24,998 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:45:27,946 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:45:29,154 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:45:32,104 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:45:34,827 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:45:37,140 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:45:40,333 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:45:43,728 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:45:46,449 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:46:20,743 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:46:27,127 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:47:13,496 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:47:15,937 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:47:17,691 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:47:18,671 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:47:19,654 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:47:21,626 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:47:38,919 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:47:52,878 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:47:58,728 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:47:59,944 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:48:03,770 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:48:06,075 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:48:07,173 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:48:11,440 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:48:17,257 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:48:20,560 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:48:22,634 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:48:28,783 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:48:31,865 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:48:33,299 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:48:37,683 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:48:49,975 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:48:50,978 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:48:53,061 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:49:02,165 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:49:04,909 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:49:08,847 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:49:16,034 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:49:19,219 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:49:20,541 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:49:27,912 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:49:40,312 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:49:50,559 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:49:53,957 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:49:55,707 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:49:57,895 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:49:59,882 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:50:01,649 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:50:02,731 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:50:06,696 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:50:08,991 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:50:10,755 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:50:12,011 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:50:14,563 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:50:21,923 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:50:26,986 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:51:04,798 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:51:17,751 - root - INFO - Directorio creado: ..\..\data
+2026-05-22 19:51:17,755 - root - INFO - Archivo JSON creado en: ..\..\data\database.json
+2026-05-22 19:51:17,756 - root - INFO - Conexión exitosa al archivo JSON: ..\..\data\database.json
+2026-05-22 19:51:17,756 - root - INFO - Conexión JSON cerrada (datos liberados de memoria).
+2026-05-22 19:52:18,548 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:52:29,378 - src.core.error_handlers - WARNING - HTTP 405: Method Not Allowed - Path: /
+2026-05-22 19:52:36,234 - src.core.error_handlers - WARNING - HTTP 405: Method Not Allowed - Path: /
+2026-05-22 19:53:08,874 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:53:15,279 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:53:40,317 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:54:08,967 - src.core.error_handlers - WARNING - HTTP 405: Method Not Allowed - Path: /
+2026-05-22 19:57:08,594 - src.core.error_handlers - WARNING - HTTP 405: Method Not Allowed - Path: /
+2026-05-22 19:57:08,611 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:57:11,829 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 19:57:19,550 - src.core.error_handlers - ERROR - Validation error: [{'type': 'missing', 'loc': ('query', 'usuario'), 'msg': 'Field required', 'input': None}, {'type': 'missing', 'loc': ('query', 'password'), 'msg': 'Field required', 'input': None}] - Path: /api/login
+2026-05-22 19:58:19,939 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:58:28,382 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:58:33,463 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:58:40,068 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:58:46,141 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:58:50,020 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:59:03,024 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:59:17,755 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:59:21,722 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:59:23,810 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:59:30,398 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:59:33,043 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:59:39,797 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:59:42,130 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:59:47,087 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:59:52,902 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 19:59:56,188 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:00:03,976 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:00:09,905 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:00:13,197 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:00:14,966 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:00:16,322 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:00:18,523 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:00:21,592 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:00:22,913 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:00:26,748 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:00:29,371 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:00:35,191 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:00:51,812 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:01:04,134 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:01:14,069 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:01:20,654 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:01:33,826 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:01:40,025 - src.core.error_handlers - ERROR - Validation error: [{'type': 'missing', 'loc': ('body', 'username'), 'msg': 'Field required', 'input': {'usuario': 'admin', 'password': 'admin123'}}] - Path: /api/login
+2026-05-22 20:02:00,433 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:02:53,554 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:02:58,198 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:03:02,169 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:03:07,574 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:03:13,964 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:03:18,166 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:03:38,227 - root - INFO - Conexión exitosa al archivo JSON: ..\..\data\database.json
+2026-05-22 20:03:38,227 - root - INFO - Conexión JSON cerrada (datos liberados de memoria).
+2026-05-22 20:03:46,495 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:03:51,151 - src.core.error_handlers - ERROR - Validation error: [{'type': 'missing', 'loc': ('body', 'username'), 'msg': 'Field required', 'input': {'usuario': 'admin', 'password': 'admin123'}}] - Path: /api/login
+2026-05-22 20:05:31,847 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:05:35,846 - root - INFO - Conexión exitosa al archivo JSON: ..\..\data\database.json
+2026-05-22 20:05:35,847 - root - INFO - Conexión JSON cerrada (datos liberados de memoria).
+2026-05-22 20:05:36,875 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /templates/layout.html
+2026-05-22 20:06:46,241 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:06:51,875 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:09:03,304 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:09:07,108 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:09:14,628 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:10:28,759 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /templates/layout.html
+2026-05-22 20:10:28,774 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:10:50,450 - root - INFO - Conexión exitosa al archivo JSON: ..\..\data\database.json
+2026-05-22 20:10:50,450 - root - INFO - Conexión JSON cerrada (datos liberados de memoria).
+2026-05-22 20:11:06,014 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:13:18,096 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:13:27,492 - root - INFO - Conexión exitosa al archivo JSON: ..\..\data\database.json
+2026-05-22 20:13:27,492 - root - INFO - Conexión JSON cerrada (datos liberados de memoria).
+2026-05-22 20:14:14,164 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:14:37,116 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:14:42,947 - root - INFO - Conexión exitosa al archivo JSON: ..\..\data\database.json
+2026-05-22 20:14:42,947 - root - INFO - Conexión JSON cerrada (datos liberados de memoria).
+2026-05-22 20:16:27,619 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:16:33,399 - root - INFO - Conexión exitosa al archivo JSON: ..\..\data\database.json
+2026-05-22 20:16:33,399 - root - INFO - Conexión JSON cerrada (datos liberados de memoria).
+2026-05-22 20:19:47,075 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:19:52,330 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:20:00,455 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:20:02,106 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:20:05,190 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:21:53,043 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:22:00,049 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:22:19,275 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:22:22,140 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:22:26,208 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:23:20,594 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:23:25,242 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:23:55,524 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:24:30,009 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:24:39,780 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:24:45,783 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:25:07,397 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:25:15,918 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:25:28,141 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:25:36,191 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:25:41,364 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:25:43,356 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:25:45,123 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:25:47,216 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:25:49,438 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:25:55,969 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:25:57,719 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:25:59,497 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:26:01,267 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:26:03,025 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:26:04,799 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:26:11,951 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:26:36,706 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:26:48,326 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:26:49,746 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:27:04,544 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:27:08,298 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:27:18,560 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:27:23,407 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:27:37,543 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:27:44,498 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:27:48,491 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:27:57,501 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:27:59,172 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:30:10,172 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:33:43,797 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:34:32,752 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:35:33,810 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:35:34,061 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:36:27,054 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:36:27,192 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:38:52,419 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:38:55,315 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:38:56,229 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /dashboard
+2026-05-22 20:40:30,716 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:42:36,419 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:42:36,424 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:42:38,209 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /mis-viajes
+2026-05-22 20:42:38,242 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:42:39,655 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:42:39,669 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:42:40,431 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /dashboard
+2026-05-22 20:42:40,445 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:42:53,813 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /dashboard
+2026-05-22 20:42:53,833 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:42:53,834 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:42:55,792 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:42:55,829 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:42:56,788 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:42:56,807 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:42:58,299 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /dashboard
+2026-05-22 20:42:58,323 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:42:59,689 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:42:59,701 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:43:30,995 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:43:30,999 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:43:32,090 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:43:32,923 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /mis-viajes
+2026-05-22 20:43:32,942 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:43:34,041 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:43:34,052 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:43:34,712 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:43:45,504 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /mensajes
+2026-05-22 20:43:47,132 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /perfil
+2026-05-22 20:44:01,188 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /mis-viajes
+2026-05-22 20:44:03,355 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /dashboard
+2026-05-22 20:44:52,875 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:44:57,679 - root - INFO - Aplicacion iniciada correctamente
+2026-05-22 20:51:11,220 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:54:07,293 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/base.css
+2026-05-22 20:54:07,294 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/index.css
+2026-05-22 20:54:07,296 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/base.js
+2026-05-22 20:54:07,297 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/index.js
+2026-05-22 20:54:07,313 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:54:13,672 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/base.css
+2026-05-22 20:54:13,673 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/index.css
+2026-05-22 20:54:13,673 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/index.js
+2026-05-22 20:54:13,673 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/base.js
+2026-05-22 20:54:13,678 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:54:14,402 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/base.css
+2026-05-22 20:54:14,402 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/base.js
+2026-05-22 20:54:14,402 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/index.css
+2026-05-22 20:54:14,403 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/index.js
+2026-05-22 20:54:14,408 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:54:14,589 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/index.css
+2026-05-22 20:54:14,589 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/base.css
+2026-05-22 20:54:14,589 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/index.js
+2026-05-22 20:54:14,590 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/base.js
+2026-05-22 20:54:14,594 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:54:14,740 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/index.css
+2026-05-22 20:54:14,741 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/base.css
+2026-05-22 20:54:14,741 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/index.js
+2026-05-22 20:54:14,741 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/base.js
+2026-05-22 20:54:14,749 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:54:14,891 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/base.css
+2026-05-22 20:54:14,891 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/index.js
+2026-05-22 20:54:14,891 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/base.js
+2026-05-22 20:54:14,892 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/index.css
+2026-05-22 20:54:14,900 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:54:15,054 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/base.css
+2026-05-22 20:54:15,055 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/index.css
+2026-05-22 20:54:15,055 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/index.js
+2026-05-22 20:54:15,055 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/base.js
+2026-05-22 20:54:15,060 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:54:15,211 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/base.css
+2026-05-22 20:54:15,211 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/index.css
+2026-05-22 20:54:15,212 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/index.js
+2026-05-22 20:54:15,212 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/base.js
+2026-05-22 20:54:15,218 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:54:15,378 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/base.css
+2026-05-22 20:54:15,378 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/base.js
+2026-05-22 20:54:15,378 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/index.js
+2026-05-22 20:54:15,378 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/index.css
+2026-05-22 20:54:15,385 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:54:21,993 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:54:37,176 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:54:41,191 - root - INFO - Conexión exitosa al archivo JSON: ..\..\data\database.json
+2026-05-22 20:54:41,192 - root - INFO - Conexión JSON cerrada (datos liberados de memoria).
+2026-05-22 20:54:42,561 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/css/index.css
+2026-05-22 20:54:42,563 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/base.js
+2026-05-22 20:54:42,564 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/index.js
+2026-05-22 20:54:51,683 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/index.js
+2026-05-22 20:54:51,683 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/base.js
+2026-05-22 20:54:51,707 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:55:14,887 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:55:57,194 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/base.js
+2026-05-22 20:55:57,196 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/index.js
+2026-05-22 20:55:57,197 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:55:57,201 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:56:54,328 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /static/js/index.js
+2026-05-22 20:56:54,509 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:56:54,537 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:57:06,331 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:57:06,524 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:57:07,618 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:57:09,964 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:57:11,031 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:57:12,404 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:57:13,598 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:57:14,369 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:57:15,081 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:57:15,828 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:59:12,690 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json
+2026-05-22 20:59:12,821 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /favicon.ico
+2026-05-22 20:59:49,379 - src.core.error_handlers - WARNING - HTTP 404: Not Found - Path: /.well-known/appspecific/com.chrome.devtools.json

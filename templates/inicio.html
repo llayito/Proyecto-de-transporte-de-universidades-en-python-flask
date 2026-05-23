@@ -1,0 +1,141 @@
+{% extends "layout.html" %}
+
+{% block title %}Inicio | Viajes Compartidos{% endblock %}
+
+{% block page_title %}Explorar viajes{% endblock %}
+{% block page_subtitle %}Encuentra tu ruta ideal para hoy{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="/static/css/inicio.css">
+{% endblock %}
+
+{% block content %}
+<!-- Tarjetas de estado -->
+<div class="stats-grid">
+    <div class="stat-card">
+        <div class="stat-emoji">🏛️</div>
+        <h3>Facultad de Ingeniería</h3>
+        <p>En camino · 12 min</p>
+    </div>
+    <div class="stat-card">
+        <div class="stat-emoji">🚗</div>
+        <h3>En camino</h3>
+        <p>12 min hasta destino</p>
+    </div>
+    <div class="stat-card">
+        <div class="stat-emoji">📚</div>
+        <h3>Biblioteca Central</h3>
+        <p>Universidad Central</p>
+    </div>
+</div>
+
+<!-- Sección ¿A dónde vas? -->
+<div class="search-section">
+    <div class="search-title">¿A dónde vas?</div>
+    <p>Encuentra o publica un viaje</p>
+    
+    <div class="search-buttons">
+        <div class="btn-primary" onclick="searchRide()">
+            🔍 Buscar viaje<br>
+            <small>Encuentra tu ruta</small>
+        </div>
+        <div class="btn-secondary" onclick="publishRide()">
+            ✨ Publicar viaje<br>
+            <small>Ofrece tu ruta</small>
+        </div>
+    </div>
+</div>
+
+<!-- Rutas Frecuentes -->
+<div class="routes-section">
+    <div class="section-header">
+        <h2>📌 Rutas frecuentes</h2>
+    </div>
+    <div class="routes-grid">
+        <div class="route-card">
+            <div class="route-info">
+                <h4>🏠 Casa</h4>
+                <p>Desde: Mi ubicación</p>
+            </div>
+            <div class="add-route" onclick="addRoute('Casa')">➕ Agregar</div>
+        </div>
+        <div class="route-card">
+            <div class="route-info">
+                <h4>🏫 Universidad</h4>
+                <p>Desde: Casa</p>
+            </div>
+            <div class="add-route" onclick="saveRoute('Universidad')">⭐ Guardar</div>
+        </div>
+        <div class="route-card">
+            <div class="route-info">
+                <h4>📖 Biblioteca</h4>
+                <p>Desde: Universidad</p>
+            </div>
+            <div class="add-route" onclick="saveRoute('Biblioteca')">⭐ Guardar</div>
+        </div>
+        <div class="route-card">
+            <div class="route-info">
+                <h4>🏙️ Centro</h4>
+                <p>Desde: Universidad</p>
+            </div>
+            <div class="add-route" onclick="addRoute('Centro')">➕ Agregar</div>
+        </div>
+    </div>
+</div>
+
+<!-- Viajes Destacados -->
+<div class="section-header">
+    <h2>✨ Viajes destacados</h2>
+</div>
+<div class="trips-grid">
+    <div class="trip-card">
+        <div class="trip-header">
+            <span class="trip-rating">⭐ 4.8</span>
+        </div>
+        <h3>Campus Norte → Universidad Central</h3>
+        <div class="trip-details">
+            <div class="trip-time">🕐 Hoy, 8:00 AM</div>
+            <span class="trip-seats">🚗 3 asientos disponibles</span>
+        </div>
+        <div class="trip-price">$2.000 COP</div>
+        <button class="btn-secondary trip-btn" onclick="joinTrip()">Solicitar viaje</button>
+    </div>
+    
+    <div class="trip-card">
+        <div class="trip-header">
+            <span class="trip-rating">⭐ 4.9</span>
+        </div>
+        <h3>Centro → Campus Sur</h3>
+        <div class="trip-details">
+            <div class="trip-time">🕐 Hoy, 9:30 AM</div>
+            <span class="trip-seats">🚗 2 asientos disponibles</span>
+        </div>
+        <div class="trip-price">$1.500 COP</div>
+        <button class="btn-secondary trip-btn" onclick="joinTrip()">Solicitar viaje</button>
+    </div>
+    
+    <div class="trip-card">
+        <div class="trip-header">
+            <span class="trip-rating">⭐ 4.7</span>
+        </div>
+        <h3>Biblioteca → Facultad Ingeniería</h3>
+        <div class="trip-details">
+            <div class="trip-time">🕐 Hoy, 10:15 AM</div>
+            <span class="trip-seats">🚗 4 asientos disponibles</span>
+        </div>
+        <div class="trip-price">$1.000 COP</div>
+        <button class="btn-secondary trip-btn" onclick="joinTrip()">Solicitar viaje</button>
+    </div>
+</div>
+
+<!-- Banner Sostenible -->
+<div class="sustainability-banner">
+    <div class="banner-emoji">🌍</div>
+    <h3>Comparte el viaje, ahorra y cuida el planeta</h3>
+    <p>Movilidad universitaria sostenible</p>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="/static/js/inicio.js"></script>
+{% endblock %}

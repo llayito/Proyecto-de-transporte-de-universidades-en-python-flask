@@ -1,0 +1,56 @@
+{% extends "layout.html" %}
+
+{% block title %}Buscar Ruta | UniRide{% endblock %}
+
+{% block page_title %}Buscar ruta{% endblock %}
+{% block page_subtitle %}Encuentra viajes disponibles en tu ruta{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="/static/css/buscar_ruta.css">
+<!-- Leaflet CSS -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet-control-geocoder@2.4.0/dist/Control.Geocoder.css" />
+{% endblock %}
+
+{% block content %}
+<!-- Formulario de búsqueda -->
+<div class="search-panel">
+    <div class="search-container">
+        <div class="search-input-group">
+            <div class="input-icon">🚀</div>
+            <input type="text" id="origin" placeholder="Origen (ej: Universidad Central)" autocomplete="off">
+        </div>
+        <button class="swap-btn" id="swapBtn" title="Intercambiar origen/destino">🔄</button>
+        <div class="search-input-group">
+            <div class="input-icon">📍</div>
+            <input type="text" id="destination" placeholder="Destino (ej: Biblioteca Central)" autocomplete="off">
+        </div>
+        <button class="search-btn" id="searchBtn">🔍 Buscar ruta</button>
+    </div>
+</div>
+
+<!-- Mapa y resultados -->
+<div class="map-results-container">
+    <div class="map-wrapper">
+        <div id="map"></div>
+    </div>
+    
+    <div class="results-sidebar">
+        <div class="results-header">
+            <h3>Viajes disponibles</h3>
+            <span id="resultsCount">0 viajes encontrados</span>
+        </div>
+        <div id="tripsList" class="trips-list">
+            <div class="loading-message">Selecciona una ruta para ver viajes disponibles</div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.js"></script>
+<script src="https://unpkg.com/leaflet-control-geocoder@2.4.0/dist/Control.Geocoder.js"></script>
+<script src="/static/js/buscar_ruta.js"></script>
+{% endblock %}

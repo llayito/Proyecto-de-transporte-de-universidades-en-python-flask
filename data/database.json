@@ -1,0 +1,32 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "admin",
+      "email": "admin@logimove.com",
+      "password": "admin123",
+      "rol": "administrador",
+      "activo": true
+    },
+    {
+      "id": 2,
+      "nombre": "operador",
+      "email": "nuevo_email@logimove.com",
+      "password": "operador123",
+      "rol": "operador",
+      "activo": false
+    },
+    {
+      "nombre": "juan_perez",
+      "email": "juan@logimove.com",
+      "password": "juan123",
+      "rol": "conductor",
+      "activo": true,
+      "id": 3
+    }
+  ],
+  "vehiculos": [],
+  "rutas": [],
+  "conductores": [],
+  "viajes": []
+}
